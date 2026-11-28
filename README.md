@@ -39,7 +39,7 @@ Na sua primeira aula de laboratório, executaremos o script de provisionamento v
 No terminal do CloudShell, copie e cole o comando "one-liner" abaixo e pressione `Enter`:
 
 ```bash
-curl -sS https://raw.githubusercontent.com/infobarbosa/data-eng-lab-aws/main/launch-lab.sh | bash
+curl -sS https://raw.githubusercontent.com/labzinho/data-eng-lab-aws/main/launch-lab.sh | bash
 ```
 
 O script realizará de forma totalmente automatizada:
